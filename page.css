@@ -1,0 +1,84 @@
+
+body {
+    background: #100b16;
+    
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #ff70c8;
+    font-size: 45px;
+    text-shadow: 0 0 15px #ff00bb;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.box {
+    background: #24132f;
+    border: 2px solid #ff65ce;
+    border-radius: 20px;
+
+    padding-bottom: 20px;
+    box-shadow: 0 0 15px #c02caa;
+    transition: 0.4s;
+}
+
+.box img {
+    width: 200px;
+    height: 200px;
+border-radius: 15px;
+margin-top: 30px ;box-shadow: 0 0 10px #ff4d6d;
+    
+}
+.box a {
+    text-decoration: none;
+}
+.box h2 {
+    color: rgb(250, 246, 246);
+    margin-top: 20px;
+    text-shadow: 0 0 10px #ff65ce;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #ff65ce;
+}
+button {
+    padding: 15px 35px;
+    background: linear-gradient(45deg, #ff4d6d, #ff8fab);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff4d6d,
+                0 0 20px #ff8fab;
+    transition: 0.4s ease;
+    margin-right: px;
+}
+
+/* Hover Effect */
+
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ff8fab, #ff4d6d);
+    box-shadow: 0 0 15px #ff4d6d,
+                0 0 30px #ff8fab,
+                0 0 50px #ff4d6d;
+    letter-spacing: 4px;
+}
+
+/* Click Effect */
+
+button:active {
+    transform: scale(0.95);
+}

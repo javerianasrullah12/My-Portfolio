@@ -1,0 +1,377 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient( 45deg,rgb(10, 51, 10) ,rgb(7, 80, 7),green,rgb(79, 221, 79),green,rgb(11, 85, 11),rgb(12, 53, 12),);
+    color: #1b5e20;
+}
+/* NAVBAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #092b1b;
+    border-radius: 10px;
+}
+
+.logo h2 {
+    color: #ffffff;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #81c784;
+}
+/* HERO SECTION */
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background: linear-gradient(
+        rgba(0, 40, 20, 0.7),
+        rgba(0, 40, 20, 0.7)
+    ),
+    url("nature.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.home-text h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.home-text p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2e7d32;
+    color: white;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #367039;
+    color: #092b1b;
+}
+/* ABOUT SECTION */
+
+.about {
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #8cc24f;
+}
+
+.about-text {
+    max-width: 800px;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    color: #1b5e20;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #45634a;
+    margin-bottom: 30px;
+}
+/* GALLERY SECTION */
+
+.gallery {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #5da863;
+}
+
+.gallery h2 {
+    font-size: 38px;
+    color: #1b5e20;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-card {
+    background-color: rgb(203, 240, 199);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery-card h3 {
+    color: #1b5e20;
+    margin-top: 15px;
+}
+
+.gallery-card:hover {
+    transform: translateY(-10px);
+}
+/* SERVICES SECTION */
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #76994f;
+}
+
+.services h2 {
+    font-size: 38px;
+    color: #1b5e20;
+    margin-bottom: 40px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #82bb84;
+    padding: 35px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card h3 {
+    color: #1b5e20;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.service-card p {
+    color: #45634a;
+    line-height: 1.7;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    background-color: #a5d6a7;
+}
+/* FOOTER SECTION */
+
+footer {
+    background-color: #092b1b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 12px 0;
+    color: #c8e6c9;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #81c784;
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 25px;
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-text h1 {
+        font-size: 35px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .home-text h1 {
+        font-size: 28px;
+    }
+
+    .about-text h2,
+    .gallery h2,
+    .services h2 {
+        font-size: 30px;
+    }
+
+}
+/* LOGO FLOAT ANIMATION */
+
+.logo h2 {
+    position: relative;
+    display: inline-block;
+    animation: floatLogo 3s ease-in-out infinite alternate;
+}
+
+/* FLOAT EFFECT */
+
+@keyframes floatLogo {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateX(-10px);
+    }
+
+    100% {
+        transform: translateX(30PX);
+    }
+}
+
+/* LIGHT GREEN SHINE EFFECT */
+
+.logo h2 {
+    background: linear-gradient(
+        90deg,
+        white,
+        #90ee90,
+        white,
+        #90ee90,
+        white
+    );
+
+    background-size: 200% auto;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    animation:
+        floatLogo 3s ease-in-out infinite,
+        shineLogo 3s linear infinite;
+}
+
+@keyframes shineLogo {
+    to {
+        background-position: 200% center;
+    }
+}
+button {
+    padding: 15px 35px;
+    background: linear-gradient(45deg, #4dff4d, #8fff8f);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #53ff4d,
+                0 0 20px #8fff95;
+    transition: 0.4s ease;
+    margin-left: px;
+}
+.button a{
+    text-decoration: none;
+}
+/* Hover Effect */
+
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #a2ff8f, #53ff4d);
+    box-shadow: 0 0 15px #62ff4d,
+                0 0 30px #8fff8f,
+                0 0 50px #62ff4d;
+    letter-spacing: 4px;
+}
+
+/* Click Effect */
+
+button:active {
+    transform: scale(0.95);
+}

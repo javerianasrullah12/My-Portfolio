@@ -1,0 +1,299 @@
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Universal Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #100817;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    width: 100%;
+    padding: 20px 8%;
+    background: #1c1025;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(190, 80, 255, 0.2);
+}
+
+nav h2 {
+    color: #e6a5ff;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.4s;
+}
+
+nav ul li a:hover {
+    color: #ff8bc9;
+    border-bottom: 2px solid #ff8bc9;
+}
+
+/* Home Section */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    background: linear-gradient(
+        120deg,
+        #160b20,
+        #39134c,
+        #701b70
+    );
+}
+
+.home-text {
+    max-width: 650px;
+}
+
+.home-text h1 {
+    font-size: 52px;
+    color: #f0b3ff;
+    margin-bottom: 20px;
+    animation: floatText 3s ease-in-out infinite;
+}
+
+.home-text p {
+    font-size: 18px;
+    color: #f5dffb;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #e65cae;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: #bd65ed;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #d66bff;
+}
+
+/* About Section */
+.about {
+    padding: 90px 12%;
+    text-align: center;
+    background: #170d20;
+}
+
+.about h1 {
+    font-size: 38px;
+    color: #e6a5ff;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 17px;
+    color: #e5c9ee;
+    line-height: 2;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Shop Section */
+.shop {
+    padding: 90px 8%;
+    text-align: center;
+    background: #100817;
+}
+
+.shop h1 {
+    font-size: 40px;
+    color: #f39bdb;
+    margin-bottom: 50px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+/* Product Cards */
+.card {
+    width: 280px;
+    background: #25132f;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(206, 92, 255, 0.15);
+    transition: 0.4s;
+    border: 1px solid #633879;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 10px 30px rgba(237, 115, 207, 0.35);
+    border-color: #ee8bce;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h2 {
+    color: #f1b5ff;
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #ff91cc;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #b65ce0;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #ed75b9;
+    transform: scale(1.08);
+}
+
+/* Contact Section */
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+    background: linear-gradient(120deg, #281038, #49164e);
+}
+
+.contact h1 {
+    font-size: 38px;
+    color: #f5a9df;
+    margin-bottom: 25px;
+}
+
+.contact p {
+    color: #f1d9f5;
+    font-size: 17px;
+    margin: 12px;
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    background: #0b0610;
+    text-align: center;
+    color: #d99af5;
+}
+
+/* Floating Animation */
+@keyframes floatText {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(12px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-text h1 {
+        font-size: 35px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+.button {
+    padding: 15px 35px;
+    background: linear-gradient(45deg, #f94dff, #ff8fff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff4dff,
+                0 0 20px #ff8ff6;
+    transition: 0.4s ease;
+    margin-left: px;
+}
+
+/* Hover Effect */
+
+.button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ff8fe7, #ff4dd8);
+    box-shadow: 0 0 15px #ff4df6,
+                0 0 30px #ff8fab,
+                0 0 50px #ff4df6;
+    letter-spacing: 4px;
+}
+
+/* Click Effect */
+
+.button:active {
+    transform: scale(0.95);
+}
+.button a{
+    text-decoration: none;
+}
